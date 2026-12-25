@@ -1,750 +1,579 @@
-
 <!DOCTYPE html>
 <html lang="pt">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#06150f">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b18">
+<meta name="description" content="Uma mensagem especial de Natal e Ano Novo 2027, criada com carinho por Pedro Panzo.">
 <title>Christmas Wishes 2026 | Pedro Panzo</title>
+
+<!-- Estatísticas privadas GoatCounter -->
+<script data-goatcounter="https://pedropanzo.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
 
 <style>
 :root {
- --gold:#f5d477;
- --green:#09271c;
- --glass:rgba(255,255,255,.075);
+  --gold:#f5d58b;
+  --green:#0c3028;
+  --glass:rgba(255,255,255,.09);
 }
-
-* {box-sizing:border-box}
-
-body {
- margin:0;
- min-height:100vh;
- background:
- radial-gradient(ellipse at 50% 0%,#286c4b,transparent 55%),
- linear-gradient(145deg,#03100b,#102d20,#030b08);
- color:white;
- font-family:Arial,sans-serif;
- text-align:center;
- overflow-x:hidden;
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  color:#fff;
+  font-family:Arial,Helvetica,sans-serif;
+  background:
+    radial-gradient(circle at 15% 15%,#245b43 0,transparent 35%),
+    radial-gradient(circle at 85% 80%,#493019 0,transparent 35%),
+    linear-gradient(140deg,#061511,#102c26 55%,#071511);
+  overflow-x:hidden;
 }
-
-button,input,select {font:inherit}
-
-#effects {
- position:fixed;
- inset:0;
- width:100%;
- height:100%;
- pointer-events:none;
- z-index:5;
+button,input,select{font:inherit}
+button{cursor:pointer}
+.snow{
+  position:fixed;
+  top:-20px;
+  color:white;
+  pointer-events:none;
+  z-index:1;
+  animation:fall linear infinite;
+  opacity:.8;
 }
-
-.glow {
- position:fixed;
- width:280px;
- height:280px;
- background:#24bd80;
- opacity:.13;
- filter:blur(100px);
- border-radius:50%;
- top:15%;
- left:15%;
- animation:glowMove 9s infinite alternate;
- pointer-events:none;
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(360deg)}
 }
-
-@keyframes glowMove {
- to {transform:translate(150px,100px) scale(1.5)}
+header{
+  padding:26px 16px 10px;
+  text-align:center;
+  position:relative;
+  z-index:2;
 }
-
-.container {
- position:relative;
- z-index:1;
- width:min(93%,560px);
- margin:28px auto;
- padding:24px 17px;
- border:1px solid #f5d47788;
- border-radius:28px;
- background:rgba(5,29,19,.48);
- backdrop-filter:blur(25px);
- -webkit-backdrop-filter:blur(25px);
- box-shadow:0 20px 70px #0008,
- inset 0 1px 2px #ffffff40;
+.brand{
+  color:var(--gold);
+  font-size:12px;
+  letter-spacing:4px;
+  text-transform:uppercase;
 }
-
-.brand {
- color:var(--gold);
- font-size:11px;
- letter-spacing:4px;
+h1{
+  font-family:Georgia,serif;
+  font-size:clamp(32px,8vw,58px);
+  margin:14px 0 8px;
+  color:#ffe7b2;
+  text-shadow:0 4px 25px #e2a83b55;
 }
-
-h1 {
- color:var(--gold);
- font-size:clamp(30px,8vw,43px);
- text-shadow:0 0 25px #f5d47766;
+.subtitle{color:#d4e8dc;font-size:15px}
+.container{
+  width:min(920px,92%);
+  margin:20px auto 45px;
+  position:relative;
+  z-index:2;
 }
-
-.tree {
- font-size:105px;
- animation:tree 2.5s infinite alternate;
+.glass{
+  background:var(--glass);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:25px;
+  padding:24px;
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  box-shadow:0 15px 45px #0004;
 }
-
-@keyframes tree {
- to {transform:scale(1.06);filter:drop-shadow(0 0 22px gold)}
+.hero{text-align:center}
+.tree{font-size:76px;filter:drop-shadow(0 0 20px #eac46a55)}
+.hero h2{font-family:Georgia,serif;color:var(--gold);font-size:28px}
+.hero p{line-height:1.7;color:#e3eee7}
+.form-area{margin-top:20px}
+input,select{
+  width:100%;
+  padding:15px;
+  margin:8px 0;
+  border-radius:13px;
+  border:1px solid #ffffff35;
+  background:#071e19cc;
+  color:white;
+  outline:none;
 }
-
-.glass {
- background:var(--glass);
- border:1px solid #ffffff38;
- border-radius:20px;
- padding:18px;
- margin:16px 0;
- backdrop-filter:blur(20px);
- -webkit-backdrop-filter:blur(20px);
- box-shadow:inset 0 1px 1px #ffffff22;
+input::placeholder{color:#b9c9c0}
+.buttons{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:center;
+  margin-top:12px;
 }
-
-.subtitle {
- color:#e6eee7;
- line-height:1.8;
- font-size:14px;
+.btn{
+  border:0;
+  border-radius:13px;
+  padding:13px 18px;
+  font-weight:bold;
+  transition:.2s;
 }
-
-input,select {
- display:block;
- width:100%;
- padding:15px;
- margin:12px 0;
- border-radius:12px;
- border:1px solid #f5d47788;
- background:#ffffff0e;
- color:white;
- outline:none;
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.gold{background:linear-gradient(135deg,#f7df9e,#c99439);color:#34230c}
+.green{background:#175b42;color:white;border:1px solid #76c49a55}
+.glassbtn{background:#ffffff12;color:white;border:1px solid #ffffff35}
+.message{
+  display:none;
+  margin-top:20px;
+  padding:22px;
+  border-radius:18px;
+  background:#fff1;
+  border:1px solid #f5d58b66;
+  line-height:1.8;
+  text-align:center;
 }
-
-select option {
- background:#102d20;
- color:white;
+.message h3{color:var(--gold);font-family:Georgia,serif}
+.section-title{
+  text-align:center;
+  color:var(--gold);
+  font-family:Georgia,serif;
+  margin:30px 0 15px;
+  font-size:25px;
 }
-
-input::placeholder {color:#c9d4ca}
-
-button {
- width:100%;
- padding:14px;
- margin:6px 0;
- border-radius:13px;
- border:1px solid #f5d47788;
- background:linear-gradient(120deg,#d9b44c,#fff0ae);
- color:#152319;
- font-weight:bold;
- cursor:pointer;
- transition:transform .2s,filter .2s;
+.countdown{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+  margin-top:15px;
 }
-
-button:active {
- transform:scale(.96);
+.timebox{
+  background:#ffffff12;
+  padding:15px 5px;
+  border-radius:14px;
+  text-align:center;
+  border:1px solid #ffffff20;
 }
-
-button.secondary {
- color:white;
- background:rgba(255,255,255,.08);
- border:1px solid #ffffff55;
+.timebox strong{display:block;font-size:25px;color:var(--gold)}
+.timebox span{font-size:11px;color:#d2e1d8}
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:13px;
 }
-
-button:disabled {
- opacity:.5;
+.feature{
+  text-align:center;
+  padding:19px 12px;
+  border:1px solid #ffffff20;
+  border-radius:18px;
+  background:#ffffff09;
 }
-
-.message {
- display:none;
- animation:appear .7s ease;
- white-space:pre-line;
- line-height:1.85;
+.feature .emoji{font-size:32px}
+.feature h3{color:var(--gold);font-size:16px}
+.feature p{font-size:13px;color:#d5e2da;line-height:1.5}
+footer{
+  text-align:center;
+  color:#b8c9bf;
+  padding:15px 10px 35px;
+  font-size:13px;
+  position:relative;
+  z-index:2;
 }
-
-@keyframes appear {
- from {opacity:0;transform:translateY(20px)}
- to {opacity:1;transform:translateY(0)}
+footer strong{color:var(--gold)}
+.modal{
+  position:fixed;
+  inset:0;
+  background:#020b09df;
+  z-index:20;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
 }
-
-.signature {
- color:var(--gold);
- font-weight:bold;
- font-size:19px;
+.modal-box{
+  width:min(420px,100%);
+  text-align:center;
+  background:linear-gradient(145deg,#174a37,#0a211b);
+  border:1px solid #f5d58b88;
+  border-radius:25px;
+  padding:28px 22px;
+  box-shadow:0 20px 70px #0009;
+  animation:pop .5s ease;
 }
-
-.present {
- font-size:85px;
- display:inline-block;
- cursor:pointer;
- animation:bounce 1.5s infinite;
- filter:drop-shadow(0 0 15px #eac65b);
+@keyframes pop{
+  from{transform:scale(.75);opacity:0}
+  to{transform:scale(1);opacity:1}
 }
-
-@keyframes bounce {
- 50% {transform:translateY(-13px) rotate(5deg)}
+.santa{font-size:85px;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.modal-box h2{color:var(--gold);font-family:Georgia,serif}
+.modal-box p{line-height:1.7;color:#e2eee6}
+#cardCanvas{display:none}
+#fireworks{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:5;
 }
-
-#santaModal {
- display:none;
- position:fixed;
- inset:0;
- z-index:10;
- background:#000c;
- backdrop-filter:blur(14px);
- padding:15px;
- align-items:center;
- justify-content:center;
-}
-
-.popup {
- width:min(100%,430px);
- max-height:90vh;
- overflow:auto;
- padding:25px;
- border:1px solid var(--gold);
- border-radius:25px;
- background:linear-gradient(145deg,#17412d,#071a11);
- box-shadow:0 0 50px #e5c35a55;
- animation:appear .7s;
-}
-
-.santa {
- font-size:100px;
- display:inline-block;
- animation:santaWave 1.3s infinite alternate;
-}
-
-@keyframes santaWave {
- to {transform:rotate(9deg) translateY(-8px)}
-}
-
-.countdown {
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:7px;
-}
-
-.time {
- padding:12px 3px;
- background:#ffffff12;
- border:1px solid #f5d47766;
- border-radius:13px;
-}
-
-.time strong {
- display:block;
- color:var(--gold);
- font-size:23px;
-}
-
-.time small {font-size:10px}
-
-#cardCanvas {
- display:none;
- width:100%;
- border-radius:12px;
-}
-
-footer {
- margin-top:28px;
- color:#c5d0c5;
- font-size:12px;
- line-height:1.9;
-}
-
-@media(max-width:370px) {
- .container {padding:20px 12px}
- .countdown {gap:4px}
- .time strong {font-size:19px}
+@media(max-width:480px){
+  .glass{padding:18px}
+  .countdown{gap:6px}
+  .timebox strong{font-size:21px}
 }
 </style>
 </head>
 
 <body>
+<canvas id="fireworks"></canvas>
 
-<canvas id="effects"></canvas>
-<div class="glow"></div>
+<header>
+  <div class="brand">Uma celebração especial</div>
+  <h1>Christmas Wishes</h1>
+  <div class="subtitle">Natal 2026 • Ano Novo 2027</div>
+</header>
 
 <main class="container">
+  <section class="glass hero">
+    <div class="tree">🎄</div>
+    <h2>O Natal é tempo de partilhar amor!</h2>
+    <p>
+      Que a magia desta época ilumine os teus caminhos,
+      traga paz à tua família e encha o teu coração
+      de esperança, alegria e muitas conquistas.
+    </p>
 
- <div class="brand">✦ UMA SAUDAÇÃO ESPECIAL DE PEDRO PANZO ✦</div>
+    <div class="form-area">
+      <input id="visitorName" maxlength="35"
+        placeholder="Escreve o teu nome aqui...">
 
- <h1>🎄 Feliz Natal! 🎄</h1>
+      <select id="category">
+        <option value="geral">Mensagem especial</option>
+        <option value="familia">Família</option>
+        <option value="amigos">Amigos</option>
+        <option value="motivacao">Motivação</option>
+        <option value="formal">Mensagem elegante</option>
+      </select>
 
- <div class="tree">🎄</div>
+      <div class="buttons">
+        <button class="btn gold" onclick="makeGreeting()">🎁 Receber mensagem</button>
+        <button class="btn glassbtn" onclick="generalGreeting()">🌟 Mensagem para todos</button>
+      </div>
+    </div>
 
- <p class="subtitle">
-  A magia do Natal chegou!
-  Que esta época traga paz, amor,
-  união e felicidade para todas as famílias.
- </p>
+    <div class="message" id="messageBox">
+      <h3 id="messageTitle">Feliz Natal!</h3>
+      <p id="messageText"></p>
+      <div class="buttons">
+        <button class="btn green" onclick="shareWhatsApp()">📲 WhatsApp</button>
+        <button class="btn glassbtn" onclick="copyGreeting()">📋 Copiar</button>
+        <button class="btn gold" onclick="downloadCard()">🖼️ Criar cartão PNG</button>
+      </div>
+    </div>
+  </section>
 
- <!-- CONTAGEM -->
+  <h2 class="section-title">⏳ A caminho de 2027</h2>
+  <section class="glass">
+    <p style="text-align:center;color:#dce9df">
+      Cada segundo aproxima-nos de um novo começo!
+    </p>
+    <div class="countdown">
+      <div class="timebox"><strong id="days">0</strong><span>Dias</span></div>
+      <div class="timebox"><strong id="hours">0</strong><span>Horas</span></div>
+      <div class="timebox"><strong id="minutes">0</strong><span>Minutos</span></div>
+      <div class="timebox"><strong id="seconds">0</strong><span>Segundos</span></div>
+    </div>
+  </section>
 
- <section class="glass">
-  <h3 style="color:#f5d477">🎆 Contagem para 2027</h3>
-  <div class="countdown">
-   <div class="time"><strong id="days">00</strong><small>DIAS</small></div>
-   <div class="time"><strong id="hours">00</strong><small>HORAS</small></div>
-   <div class="time"><strong id="minutes">00</strong><small>MINUTOS</small></div>
-   <div class="time"><strong id="seconds">00</strong><small>SEGUNDOS</small></div>
+  <h2 class="section-title">✨ A magia desta celebração</h2>
+  <section class="glass feature-grid">
+    <div class="feature">
+      <div class="emoji">🎅</div>
+      <h3>Pai Natal</h3>
+      <p>Uma saudação especial para dar as boas-vindas.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">💌</div>
+      <h3>Mensagens especiais</h3>
+      <p>Palavras de carinho para amigos, família e todos.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🖼️</div>
+      <h3>Cartões digitais</h3>
+      <p>Cria um cartão de Natal e partilha com quem gostas.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🎆</div>
+      <h3>Fogo de artifício</h3>
+      <p>Uma pequena celebração para receber 2027.</p>
+    </div>
+  </section>
+
+  <div class="buttons" style="margin-top:22px">
+    <button class="btn gold" onclick="launchFireworks()">🎆 Celebrar!</button>
+    <button class="btn glassbtn" onclick="showSanta()">🎅 Chamar o Pai Natal</button>
   </div>
-  <button class="secondary" onclick="fireworks()">
-   🎆 Lançar fogo de artifício
-  </button>
- </section>
-
- <!-- PERSONALIZAÇÃO -->
-
- <section class="glass">
-  <h3 style="color:#f5d477">💌 A tua mensagem especial</h3>
-
-  <input id="personName"
-   maxlength="35"
-   placeholder="Escreve o teu nome">
-
-  <select id="category">
-   <option value="friend">Mensagem para amigos</option>
-   <option value="family">Mensagem para família</option>
-   <option value="love">Mensagem de carinho</option>
-   <option value="motivation">Mensagem de motivação</option>
-   <option value="formal">Mensagem elegante</option>
-  </select>
-
-  <button onclick="personalGreeting()">
-   ✨ Criar mensagem personalizada
-  </button>
-
-  <button class="secondary" onclick="generalGreeting()">
-   🎄 Mensagem geral para todos
-  </button>
- </section>
-
- <!-- RESULTADO -->
-
- <section class="glass message" id="result">
-  <h2 id="resultTitle" style="color:#f5d477"></h2>
-  <p id="resultText"></p>
-  <p class="signature">Com carinho, Pedro Panzo ❤️</p>
-
-  <button onclick="shareMessage()">📲 Partilhar no WhatsApp</button>
-  <button class="secondary" onclick="copyMessage()">📋 Copiar mensagem</button>
-  <button class="secondary" onclick="generateCard()">🎨 Criar cartão em imagem</button>
-  <button class="secondary" onclick="personalGreeting()">🔄 Nova mensagem</button>
-
-  <img id="cardCanvas" alt="Cartão de Natal personalizado">
-  <a id="downloadCard" style="display:none;color:#f5d477;margin:12px">
-   Descarregar cartão
-  </a>
- </section>
-
- <!-- PAI NATAL -->
-
- <section class="glass">
-  <h3 style="color:#f5d477">🎁 Um presente para ti</h3>
-  <p class="subtitle">
-   O Pai Natal preparou uma surpresa especial.
-   Abre o presente para descobrir!
-  </p>
-
-  <div class="present" onclick="openPresent()">🎁</div>
-
-  <button onclick="openPresent()">
-   Abrir presente do Pai Natal
-  </button>
- </section>
-
- <!-- ASSINATURA -->
-
- <section class="glass">
-  <h3 style="color:#f5d477">✨ Uma mensagem do criador</h3>
-  <p class="subtitle">
-   Desejo a todos um Feliz Natal
-   e um Próspero Ano Novo 2027!
-   Que nunca faltem saúde, paz,
-   amor e grandes conquistas.
-  </p>
-  <div class="signature">Pedro Panzo ❤️</div>
- </section>
-
- <footer>
-  CHRISTMAS WISHES 2026<br>
-  Criado com ❤️ por Pedro Panzo<br>
-  Python • HTML • CSS • JavaScript
- </footer>
-
 </main>
 
-<!-- JANELA DO PAI NATAL -->
+<footer>
+  Feito com carinho, alegria e espírito natalício.<br>
+  <strong>Pedro Panzo</strong> · Christmas Wishes 2026
+  <br><br>
+  Que 2027 seja um ano cheio de novas oportunidades!
+</footer>
 
-<div id="santaModal" onclick="outsideClose(event)">
- <div class="popup">
-
-  <div class="santa">🎅</div>
-  <h2 style="color:#f5d477">HO HO HO!</h2>
-
-  <h2>Feliz Natal!</h2>
-
-  <p class="subtitle">
-   Que a magia do Natal ilumine a tua casa,
-   fortaleça os teus sonhos e traga momentos
-   inesquecíveis para ti e para a tua família.
-  </p>
-
-  <h2 style="color:#f5d477">
-   🎆 Próspero Ano Novo 2027!
-  </h2>
-
-  <p class="subtitle">
-   Um novo ano representa novas oportunidades,
-   novas conquistas e novas histórias.
-   Que 2027 seja extraordinário!
-  </p>
-
-  <div class="signature">
-   Com carinho,<br>Pedro Panzo ❤️
+<div class="modal" id="santaModal">
+  <div class="modal-box">
+    <div class="santa">🎅</div>
+    <h2>Ho! Ho! Ho! Feliz Natal!</h2>
+    <p id="santaGreeting">
+      Olá! Que alegria receber-te por aqui!
+      Desejo-te um Natal cheio de paz, amor e felicidade
+      e um Próspero Ano Novo de 2027!
+    </p>
+    <div class="buttons">
+      <button class="btn gold" onclick="speakSanta()">🔊 Ouvir o Pai Natal</button>
+      <button class="btn green" onclick="closeSanta()">🎁 Entrar na celebração</button>
+    </div>
   </div>
-
-  <p style="font-size:32px">🎄 🎁 ⭐ 🎆</p>
-
-  <button onclick="closePresent()">Obrigado! ❤️</button>
-
-  <button class="secondary" onclick="shareSanta()">
-   📲 Partilhar surpresa
-  </button>
-
- </div>
 </div>
 
+<canvas id="cardCanvas" width="1000" height="1200"></canvas>
+
 <script>
-
-// MENSAGENS PERSONALIZADAS
-
 const messages = {
-
- friend: [
-  n => `Olá, ${n}! 🎄 Que este Natal fortaleça as nossas amizades e encha os teus dias de alegria. Que 2027 traga novas aventuras, boas oportunidades e muitas conquistas!`,
-  n => `${n}, desejo-te um Natal cheio de sorrisos, bons momentos e amizades verdadeiras. Que o próximo ano seja ainda melhor e cheio de histórias bonitas!`,
-  n => `Uma saudação especial para ti, ${n}! Que nunca te faltem motivos para sorrir, pessoas boas ao teu lado e coragem para realizar os teus sonhos. Feliz Natal e bom 2027!`
+ geral:[
+  "Que este Natal traga paz ao teu coração, amor à tua família e esperança para todos os teus sonhos. Feliz Natal e um maravilhoso 2027!",
+  "Que a luz do Natal ilumine cada passo teu. Que nunca faltem saúde, união, alegria e motivos para sorrir. Boas festas!",
+  "Que esta época seja o início de novas oportunidades, grandes conquistas e momentos inesquecíveis. Feliz Natal e Próspero Ano Novo!"
  ],
-
- family: [
-  n => `Querido(a) ${n}, que a paz e a união estejam sempre presentes na tua família. Que este Natal seja cheio de amor e que 2027 traga saúde e bênçãos para todos!`,
-  n => `${n}, que a tua casa esteja cheia de alegria, compreensão e momentos inesquecíveis. Desejo-te um Feliz Natal e um Ano Novo maravilhoso!`,
-  n => `Neste Natal, ${n}, desejo que nunca faltem amor, união e saúde à tua família. Que o novo ano traga muitas razões para celebrar!`
+ familia:[
+  "A família é um dos maiores presentes da vida. Que este Natal fortaleça os nossos laços e nos ofereça muitos momentos felizes.",
+  "Que a nossa casa esteja sempre cheia de amor, união, respeito e alegria. Um Natal maravilhoso para toda a família!",
+  "Que nunca nos faltem motivos para estarmos juntos. Feliz Natal e um Ano Novo cheio de bênçãos e conquistas!"
  ],
-
- love: [
-  n => `${n}, que esta época especial te ofereça carinho, paz e momentos que aqueçam o coração. Que o teu 2027 seja cheio de felicidade e boas surpresas!`,
-  n => `Uma mensagem especial para ti, ${n}. Que a luz do Natal ilumine os teus dias e que cada novo amanhecer traga esperança e alegria. Feliz Natal!`,
-  n => `${n}, que a felicidade te acompanhe neste Natal e durante todo o novo ano. Que os melhores sentimentos estejam sempre presentes na tua vida!`
+ amigos:[
+  "A amizade torna os dias melhores. Obrigado por fazeres parte desta caminhada. Que tenhas um Natal incrível e um 2027 cheio de vitórias!",
+  "Que a alegria deste Natal acompanhe todos os teus passos. Que os teus sonhos ganhem novas oportunidades. Boas festas!",
+  "Um amigo especial merece desejos especiais: paz, felicidade, saúde e muitas conquistas. Feliz Natal!"
  ],
-
- motivation: [
-  n => `${n}, que este Natal seja o início de uma nova fase. Nunca deixes de acreditar nos teus objetivos. Que 2027 seja um ano de coragem, aprendizagem e grandes conquistas!`,
-  n => `Querido(a) ${n}, cada novo ano traz uma nova oportunidade para crescer. Continua a lutar pelos teus sonhos e acredita nas tuas capacidades. Feliz Natal e bom 2027!`,
-  n => `${n}, que os desafios do passado se transformem em aprendizagem e que o futuro te reserve muitas vitórias. Um Natal cheio de esperança!`
+ motivacao:[
+  "Que 2027 seja uma nova oportunidade para aprender, crescer e alcançar os teus objetivos. Nunca deixes de acreditar no teu potencial!",
+  "Cada novo ano traz uma nova página. Escreve uma história de coragem, dedicação e conquistas. Feliz Natal!",
+  "Que os desafios se transformem em aprendizagem e que cada esforço te aproxime dos teus sonhos. Um excelente 2027!"
  ],
-
- formal: [
-  n => `Estimado(a) ${n}, desejo-lhe um Santo e Feliz Natal, repleto de serenidade, saúde e harmonia. Que o Ano Novo 2027 seja próspero e repleto de realizações.`,
-  n => `${n}, receba os meus votos de Boas Festas, felicidade e sucesso. Que o novo ano traga oportunidades e realizações pessoais e profissionais.`,
-  n => `Que esta época festiva seja marcada pela paz e pela união, ${n}. Desejo-lhe um Feliz Natal e um Próspero Ano Novo 2027!`
+ formal:[
+  "Desejo-lhe um Feliz Natal, repleto de paz e harmonia, e um Ano Novo de 2027 com saúde, prosperidade e sucesso.",
+  "Que esta época festiva seja marcada pela união e pela esperança. Votos de boas festas e de um excelente ano novo.",
+  "Apresento os meus melhores votos de felicidade, paz e prosperidade para si e para a sua família. Feliz Natal!"
  ]
 };
 
-let currentMessage = "";
+let currentGreeting = "";
 let currentName = "";
 
-function displayMessage(title, message) {
- currentMessage = message;
- document.getElementById("resultTitle").textContent = title;
- document.getElementById("resultText").textContent = message;
- document.getElementById("result").style.display = "block";
- document.getElementById("cardCanvas").style.display = "none";
- document.getElementById("downloadCard").style.display = "none";
-
- document.getElementById("result").scrollIntoView({
-  behavior:"smooth",block:"center"
- });
+function safeName(value){
+ return value.trim().replace(/[<>]/g,"").slice(0,35);
 }
 
-function personalGreeting() {
- const name = document.getElementById("personName").value.trim();
- const category = document.getElementById("category").value;
-
- if(!name) {
-  alert("Escreve o teu nome primeiro!");
+function makeGreeting(){
+ const name = safeName(document.getElementById("visitorName").value);
+ if(!name){
+  alert("Escreve primeiro o teu nome!");
   return;
  }
-
  currentName = name;
-
- const options = messages[category];
- const selected = options[Math.floor(Math.random()*options.length)];
-
- const message =
- selected(name) +
- "\n\nFeliz Natal e Próspero Ano Novo 2027! 🎄🎆";
-
- displayMessage("Feliz Natal, "+name+"! ❤️",message);
+ const type = document.getElementById("category").value;
+ const choices = messages[type] || messages.geral;
+ currentGreeting = choices[Math.floor(Math.random()*choices.length)];
+ document.getElementById("messageTitle").textContent = "Feliz Natal, "+name+"! 🎄";
+ document.getElementById("messageText").textContent = name+", "+currentGreeting;
+ document.getElementById("messageBox").style.display="block";
+ document.getElementById("messageBox").scrollIntoView({behavior:"smooth",block:"nearest"});
 }
 
-function generalGreeting() {
- currentName = "Todos";
-
- const message =
- "🎄 FELIZ NATAL A TODOS! 🎄\n\n"+
- "Que esta época seja repleta de paz, amor, "+
- "união e felicidade. Que o Ano Novo 2027 "+
- "traga saúde, esperança, novas oportunidades "+
- "e grandes conquistas.\n\n"+
- "Com carinho, Pedro Panzo ❤️";
-
- displayMessage("Uma saudação para todos!",message);
+function generalGreeting(){
+ currentName = "Amigos";
+ currentGreeting = messages.geral[Math.floor(Math.random()*messages.geral.length)];
+ document.getElementById("messageTitle").textContent="Uma mensagem para todos! 🌟";
+ document.getElementById("messageText").textContent=currentGreeting;
+ document.getElementById("messageBox").style.display="block";
 }
 
-// WHATSAPP
-
-function shareMessage() {
- if(!currentMessage) return;
-
- const text = currentMessage+
- "\n\nUma saudação de Pedro Panzo ❤️";
-
- window.open(
-  "https://wa.me/?text="+encodeURIComponent(text),
-  "_blank"
- );
+function shareWhatsApp(){
+ const text = "🎄 CHRISTMAS WISHES 2026 🎄\n\n"+
+  (currentGreeting ? currentGreeting : "Feliz Natal e um Próspero Ano Novo de 2027!")+
+  "\n\nRecebe também a tua mensagem especial: "+
+  window.location.href;
+ window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank");
 }
 
-function shareSanta() {
- const text =
- "🎅 FELIZ NATAL E PRÓSPERO ANO NOVO 2027! 🎄\n\n"+
- "Que a paz, a saúde e a felicidade estejam contigo "+
- "e com a tua família.\n\nCom carinho, Pedro Panzo ❤️";
-
- window.open(
-  "https://wa.me/?text="+encodeURIComponent(text),
-  "_blank"
- );
-}
-
-async function copyMessage() {
- if(!currentMessage) return;
-
- try {
-  await navigator.clipboard.writeText(currentMessage);
+async function copyGreeting(){
+ const text = document.getElementById("messageTitle").textContent+"\n"+
+  document.getElementById("messageText").textContent;
+ try{
+  await navigator.clipboard.writeText(text);
   alert("Mensagem copiada!");
- } catch(e) {
-  alert("Não foi possível copiar automaticamente.");
+ }catch(e){
+  alert("Não foi possível copiar automaticamente neste navegador.");
  }
 }
 
-// CARTÃO PNG
+function downloadCard(){
+ const canvas=document.getElementById("cardCanvas");
+ const ctx=canvas.getContext("2d");
+ const name=currentName || "Amigos";
+ const greeting=currentGreeting || messages.geral[0];
 
-function generateCard() {
- if(!currentMessage) return;
+ const grad=ctx.createLinearGradient(0,0,1000,1200);
+ grad.addColorStop(0,"#0b3828");
+ grad.addColorStop(1,"#071711");
+ ctx.fillStyle=grad;
+ ctx.fillRect(0,0,1000,1200);
 
- const canvas = document.createElement("canvas");
- canvas.width=1080;
- canvas.height=1350;
+ ctx.strokeStyle="#e9c879";
+ ctx.lineWidth=8;
+ ctx.strokeRect(35,35,930,1130);
+ ctx.strokeStyle="#ffffff55";
+ ctx.lineWidth=2;
+ ctx.strokeRect(55,55,890,1090);
 
- const c=canvas.getContext("2d");
+ ctx.textAlign="center";
+ ctx.fillStyle="#f5d58b";
+ ctx.font="bold 100px Georgia";
+ ctx.fillText("🎄",500,220);
+ ctx.font="bold 72px Georgia";
+ ctx.fillText("Feliz Natal!",500,370);
 
- const gradient=c.createLinearGradient(0,0,1080,1350);
- gradient.addColorStop(0,"#123d29");
- gradient.addColorStop(1,"#03120b");
+ ctx.fillStyle="#ffffff";
+ ctx.font="bold 48px Arial";
+ ctx.fillText(name.slice(0,24),500,480);
 
- c.fillStyle=gradient;
- c.fillRect(0,0,1080,1350);
-
- c.strokeStyle="#f5d477";
- c.lineWidth=8;
- c.strokeRect(35,35,1010,1280);
-
- c.textAlign="center";
-
- c.fillStyle="#f5d477";
- c.font="bold 75px Arial";
- c.fillText("🎄 FELIZ NATAL 🎄",540,190);
-
- c.font="160px Arial";
- c.fillText("🎅",540,405);
-
- c.font="bold 48px Arial";
- c.fillText(
-  currentName==="Todos"?"Uma mensagem especial":"Para "+currentName,
-  540,535
- );
-
- c.fillStyle="#ffffff";
- c.font="38px Arial";
-
- const words=currentMessage.split(/\s+/);
- const lines=[];
- let line="";
-
- for(const word of words) {
-  const test=line?line+" "+word:word;
-  if(c.measureText(test).width>850 && line) {
-   lines.push(line);
-   line=word;
-  } else {
-   line=test;
-  }
+ ctx.fillStyle="#e9e6d7";
+ ctx.font="32px Arial";
+ const words=greeting.split(" ");
+ let line="",lines=[],max=31;
+ for(const word of words){
+  if((line+" "+word).trim().length>max){
+   lines.push(line);line=word;
+  }else line+=(line?" ":"")+word;
  }
- if(line) lines.push(line);
+ if(line)lines.push(line);
+ lines.slice(0,8).forEach((l,i)=>ctx.fillText(l,500,590+i*53));
 
- lines.slice(0,9).forEach((l,i)=>{
-  c.fillText(l,540,650+i*65);
- });
+ ctx.fillStyle="#f5d58b";
+ ctx.font="bold 35px Georgia";
+ ctx.fillText("Próspero Ano Novo 2027!",500,1000);
+ ctx.font="27px Arial";
+ ctx.fillText("Criado com carinho por Pedro Panzo",500,1080);
 
- c.fillStyle="#f5d477";
- c.font="bold 48px Arial";
- c.fillText("PRÓSPERO ANO NOVO 2027!",540,1120);
-
- c.font="bold 43px Arial";
- c.fillText("Pedro Panzo ❤️",540,1220);
-
- const image=document.getElementById("cardCanvas");
- image.src=canvas.toDataURL("image/png");
- image.style.display="block";
-
- const link=document.getElementById("downloadCard");
- link.href=image.src;
- link.download="Feliz_Natal_Pedro_Panzo.png";
- link.textContent="⬇️ Descarregar cartão PNG";
- link.style.display="inline-block";
+ const link=document.createElement("a");
+ link.download="Cartao-Natal-"+name.replace(/\s+/g,"-")+".png";
+ link.href=canvas.toDataURL("image/png");
+ link.click();
 }
 
-// PRESENTE
-
-function openPresent() {
+function showSanta(){
  document.getElementById("santaModal").style.display="flex";
- fireworks();
 }
-
-function closePresent() {
+function closeSanta(){
  document.getElementById("santaModal").style.display="none";
+ if(window.speechSynthesis) window.speechSynthesis.cancel();
+}
+function speakSanta(){
+ if(!("speechSynthesis" in window)){
+  alert("A leitura em voz alta não está disponível neste navegador.");
+  return;
+ }
+ const text=document.getElementById("santaGreeting").textContent;
+ const speech=new SpeechSynthesisUtterance(text);
+ speech.lang="pt-PT";
+ speech.rate=.88;
+ speech.pitch=.9;
+ window.speechSynthesis.cancel();
+ window.speechSynthesis.speak(speech);
 }
 
-function outsideClose(e) {
- if(e.target.id==="santaModal") closePresent();
-}
-
-// CONTAGEM REGRESSIVA
-
-function countdown() {
+function updateCountdown(){
  const target=new Date("2027-01-01T00:00:00+01:00").getTime();
  const now=Date.now();
- const diff=Math.max(0,target-now);
-
- const d=Math.floor(diff/86400000);
- const h=Math.floor(diff%86400000/3600000);
- const m=Math.floor(diff%3600000/60000);
- const s=Math.floor(diff%60000/1000);
-
- document.getElementById("days").textContent=d;
- document.getElementById("hours").textContent=h;
- document.getElementById("minutes").textContent=m;
- document.getElementById("seconds").textContent=s;
+ let distance=target-now;
+ if(distance<0)distance=0;
+ const days=Math.floor(distance/86400000);
+ const hours=Math.floor((distance%86400000)/3600000);
+ const minutes=Math.floor((distance%3600000)/60000);
+ const seconds=Math.floor((distance%60000)/1000);
+ document.getElementById("days").textContent=days;
+ document.getElementById("hours").textContent=hours;
+ document.getElementById("minutes").textContent=minutes;
+ document.getElementById("seconds").textContent=seconds;
+ if(distance===0)launchFireworks();
 }
+setInterval(updateCountdown,1000);
+updateCountdown();
 
-countdown();
-setInterval(countdown,1000);
-
-// NEVE E FOGO DE ARTIFÍCIO
-
-const canvas=document.getElementById("effects");
-const ctx=canvas.getContext("2d");
-
-let flakes=[];
-let sparks=[];
-
-function resize() {
- const ratio=Math.min(devicePixelRatio||1,2);
- canvas.width=innerWidth*ratio;
- canvas.height=innerHeight*ratio;
- canvas.style.width=innerWidth+"px";
- canvas.style.height=innerHeight+"px";
- ctx.setTransform(ratio,0,0,ratio,0,0);
+function makeSnow(){
+ const amount=window.innerWidth<600?22:45;
+ for(let i=0;i<amount;i++){
+  const flake=document.createElement("div");
+  flake.className="snow";
+  flake.textContent="❄";
+  flake.style.left=Math.random()*100+"vw";
+  flake.style.fontSize=(9+Math.random()*13)+"px";
+  flake.style.animationDuration=(8+Math.random()*13)+"s";
+  flake.style.animationDelay=(-Math.random()*15)+"s";
+  document.body.appendChild(flake);
+ }
 }
+makeSnow();
 
-function createSnow() {
- flakes=Array.from({length:55},()=>({
-  x:Math.random()*innerWidth,
-  y:Math.random()*innerHeight,
-  r:Math.random()*2.5+.5,
-  v:Math.random()*1+.3
- }));
+const fw=document.getElementById("fireworks");
+const fctx=fw.getContext("2d");
+let particles=[];
+let fwRunning=false;
+
+function resizeFW(){
+ fw.width=window.innerWidth;
+ fw.height=window.innerHeight;
 }
+resizeFW();
+window.addEventListener("resize",resizeFW);
 
-function fireworks() {
- for(let i=0;i<5;i++) {
-  const x=Math.random()*innerWidth;
-  const y=Math.random()*innerHeight*.55;
-  const hue=Math.random()*360;
-
-  for(let j=0;j<32;j++) {
-   const angle=Math.PI*2*j/32;
+function launchFireworks(){
+ for(let n=0;n<5;n++){
+  const x=Math.random()*fw.width;
+  const y=Math.random()*fw.height*.55;
+  for(let i=0;i<35;i++){
+   const angle=Math.PI*2*i/35;
    const speed=1+Math.random()*4;
-
-   sparks.push({
+   particles.push({
     x,y,
     vx:Math.cos(angle)*speed,
     vy:Math.sin(angle)*speed,
-    life:65,
-    hue
+    life:50+Math.random()*20,
+    color:["#f5d58b","#ffffff","#64dba0","#ff7d7d"][n%4]
    });
   }
  }
+ if(!fwRunning)animateFireworks();
 }
-
-function animate() {
- ctx.clearRect(0,0,innerWidth,innerHeight);
-
- ctx.fillStyle="rgba(255,255,255,.85)";
- flakes.forEach(f=>{
-  ctx.beginPath();
-  ctx.arc(f.x,f.y,f.r,0,Math.PI*2);
-  ctx.fill();
-  f.y+=f.v;
-  if(f.y>innerHeight) {
-   f.y=-5;
-   f.x=Math.random()*innerWidth;
-  }
- });
-
- sparks=sparks.filter(p=>p.life>0);
-
- sparks.forEach(p=>{
-  ctx.beginPath();
-  ctx.fillStyle=`hsla(${p.hue},100%,65%,${p.life/65})`;
-  ctx.arc(p.x,p.y,3,0,Math.PI*2);
-  ctx.fill();
-
+function animateFireworks(){
+ fwRunning=true;
+ fctx.clearRect(0,0,fw.width,fw.height);
+ particles=particles.filter(p=>p.life>0);
+ for(const p of particles){
   p.x+=p.vx;
   p.y+=p.vy;
   p.vy+=.025;
   p.life--;
- });
-
- requestAnimationFrame(animate);
+  fctx.globalAlpha=Math.min(1,p.life/30);
+  fctx.fillStyle=p.color;
+  fctx.beginPath();
+  fctx.arc(p.x,p.y,2.5,0,Math.PI*2);
+  fctx.fill();
+ }
+ fctx.globalAlpha=1;
+ if(particles.length){
+  requestAnimationFrame(animateFireworks);
+ }else{
+  fwRunning=false;
+  fctx.clearRect(0,0,fw.width,fw.height);
+ }
 }
 
-window.addEventListener("resize",()=>{
- resize();
- createSnow();
+window.addEventListener("load",()=>{
+ setTimeout(showSanta,700);
 });
-
-resize();
-createSnow();
-animate();
-
 </script>
 </body>
 </html>
-0
